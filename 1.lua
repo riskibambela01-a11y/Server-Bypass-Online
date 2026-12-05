@@ -1370,7 +1370,7 @@ if self.UIRoot.WidgetSwitcher_Quality then
 self.UIRoot.WidgetSwitcher_Quality:SetActiveWidgetIndex(0)
 end
 if self.UIRoot.TextBlock_High then
-self.UIRoot.TextBlock_High:SetText("Telegram @riskibambela")
+self.UIRoot.TextBlock_High:SetText("BYPASS @riskibambela")
 self.UIRoot.TextBlock_High:SetColorAndOpacity(FSlateColor(FLinearColor(12,10,0,1)))
 end
 if self.UIRoot.TextBlock_Low then
