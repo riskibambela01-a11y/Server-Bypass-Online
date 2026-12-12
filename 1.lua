@@ -16,7 +16,7 @@
 -- ============================================================
 local AK_EXPIRE_YEAR     = 2027
 local AK_EXPIRE_MONTH    = 01
-local AK_EXPIRE_DAY      = 13
+local AK_EXPIRE_DAY      = 14
 local AK_OWNER_CONTACT   = "@riskibambela"
 local AK_EXPIRE_INTERVAL = 3.0
 
